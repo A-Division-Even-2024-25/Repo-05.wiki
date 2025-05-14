@@ -8,6 +8,8 @@
 | No. of stamps    | 8         |
 | Speed of stamping| 8         |
 | Cost             | 6         |
+***
+
 
 ## **PUGH Chart**
 ***
@@ -22,6 +24,8 @@
 | **Score (+)**      |           | 35        | 33        | 33        |           | 29        |
 | **Score (-)**      |           | 11        | 12        | 12        |           | 17        |
 | **Total**          |           | 24        | 21        | 21        |           | 12        |
+***
+
 
 # **Justification**
 ***
@@ -53,4 +57,9 @@
 | 5          | Portability   | 5     |Wood is lightweight compared to metals.  DIY stamping kits are lightweight and compact, making the stamping system easy                                    |
 | 5          | Maintenance   | 6     | DIY stamping kit is low-maintenance and easy to replace. IR sensors & LED indicators are standard & easily replacable.                               |
 | 5          | Cost          | 6     |Conveyor belt are affordable and readily available. DIY stamps Significantly cheaper than industrial stamping mechanisms.                                   |
+
+***
+# **Selected Concept and Design:**
+***
+![Screenshot 2025-05-14 201753](https://github.com/user-attachments/assets/00e6fe2f-7a88-45b8-9ef1-ddcb6f399f6b)
 
