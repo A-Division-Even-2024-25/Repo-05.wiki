@@ -53,11 +53,11 @@
 | 4          | Cost          | 6     |Plastic is cost-effective & cheaper than metal / composite materials.IR sensors & LED displays add minor costs, but still affordable.                             |
 | 5          | Safety        | 9     |Wood is non-conductive, reducing the risk of electrical hazards .Conveyor belt reduces manual handling of materials, minimizing risks of injuries .DIY stamp kits eliminate complex mechanical parts, reducing risks of mechanical failures or injuries.                               |
 | 5          | Ease of Use   | 14    |Conveyor belt automates material movement, reducing manual effort and improving efficiency .Simple to install and replace, requiring minimal expertise.
-                            |
-| 5          | Portability   | 5     |Wood is lightweight compared to metals.  DIY stamping kits are lightweight and compact, making the stamping system easy                                    |
+                             |
+| 5          | Portability   | 5     |Wood is lightweight compared to metals.  DIY stamping kits are lightweight and compact, making the stamping system easy                                 |
 | 5          | Maintenance   | 6     | DIY stamping kit is low-maintenance and easy to replace. IR sensors & LED indicators are standard & easily 
- replacable.                               |
-| 5          | Cost          | 6     |Conveyor belt are affordable and readily available. DIY stamps Significantly cheaper than industrial stamping mechanisms.                                   |
+ replacable.                 |
+| 5          | Cost          | 6     |Conveyor belt are affordable and readily available. DIY stamps Significantly cheaper than industrial stamping mechanisms.                  |
 
 ***
 # **Selected Concept and Design:**
