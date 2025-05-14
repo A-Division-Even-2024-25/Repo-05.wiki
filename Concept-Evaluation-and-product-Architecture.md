@@ -1,4 +1,6 @@
-_**# A. Weightage of objectives**_
+# _**# A. Weightage of objectives**_
+***
+
 | Objectives       | Weightage |
 |------------------|-----------|
 | Accuracy         | 9         |
@@ -7,7 +9,9 @@ _**# A. Weightage of objectives**_
 | Speed of stamping| 8         |
 | Cost             | 6         |
 
-_**# PUGH Chart**_
+## _**# PUGH Chart**_
+***
+
 | Objectives         | Weightage | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5 |
 |--------------------|-----------|-----------|-----------|-----------|-----------|-----------|
 | Accuracy           | 9         | +         | +         | +         | DATUM     | +         |
@@ -18,3 +22,5 @@ _**# PUGH Chart**_
 | **Score (+)**      |           | 35        | 33        | 33        |           | 29        |
 | **Score (-)**      |           | 11        | 12        | 12        |           | 17        |
 | **Total**          |           | 24        | 21        | 21        |           | 12        |
+
+`_**## Justification**_`
